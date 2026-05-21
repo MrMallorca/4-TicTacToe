@@ -1,0 +1,40 @@
+
+.board{
+    position: absolute;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    top: 40%;
+    right: 45%;
+}
+
+/* Ocultar radio original */
+.board input[type="radio"]{
+    visibility: hidden;
+    position: absolute;
+}
+
+/* Cuadrado */
+.board label{
+    width: 50px;
+    height: 50px;
+    border: 2px solid #555;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.2s;
+    border-radius: 6px; /* opcional */
+}
+
+/* Hover */
+.board label:hover{
+    background-color: #f0f0f0;
+}
+
+.restartBtn
+{
+    position: absolute;
+    top: 70%;
+    right: 48%;
+}
